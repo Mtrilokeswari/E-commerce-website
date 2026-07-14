@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaStore | Premium E-Commerce</title>
+    <meta name="description" content="NovaStore is a premium modern e-commerce experience with premium products, fast search, and a refined shopping experience." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=2" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="navbar glass">
+        <a href="#home" class="logo" aria-label="NovaStore homepage">
+          <img src="images/logo.svg" alt="NovaStore logo" />
+          <span>NovaStore</span>
+        </a>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-btn theme-toggle btn-ripple" id="themeToggle" aria-label="Toggle dark mode">
+            <span class="theme-icon">☀️</span>
+          </button>
+          <button class="icon-btn wishlist-btn btn-ripple" id="wishlistToggle" aria-label="Open wishlist">
+            <span>♡</span>
+            <span class="badge wishlist-count" id="wishlistCount">0</span>
+          </button>
+          <button class="icon-btn cart-btn btn-ripple" id="cartToggle" aria-label="Open cart">
+            <span>🛍️</span>
+            <span class="badge cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="home">
+        <section class="hero reveal">
+          <div class="hero-content">
+            <p class="eyebrow">New Season • Premium Edit</p>
+            <h1>Elevated essentials for modern living.</h1>
+            <p class="hero-description">
+              Discover a refined collection of technology, fashion, and lifestyle pieces designed for comfort,
+              performance, and standout style.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" class="btn btn-primary btn-ripple">Shop Now</a>
+              <a href="#about" class="btn btn-secondary btn-ripple">Explore More</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong>4.9/5</strong>
+                <span>Rated by 12k+ customers</span>
+              </div>
+              <div>
+                <strong>24h</strong>
+                <span>Fast dispatch</span>
+              </div>
+              <div>
+                <strong>Free</strong>
+                <span>Returns on premium orders</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card">
+              <img src="images/hero.svg" alt="Premium fashion and technology showcase" />
+            </div>
+            <div class="shape shape-one"></div>
+            <div class="shape shape-two"></div>
+            <div class="shape shape-three"></div>
+          </div>
+        </section>
+
+        <section class="trust-bar reveal">
+          <div>Free shipping over $150</div>
+          <div>Secure checkout</div>
+          <div>Lifetime support</div>
+          <div>Certified premium quality</div>
+        </section>
+
+        <section id="products" class="products-section reveal">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Curated collection</p>
+              <h2>Discover our premium range</h2>
+            </div>
+            <a href="#products" class="text-link">View all essentials</a>
+          </div>
+
+          <div class="product-controls">
+            <div class="search-wrap">
+              <input type="text" id="searchInput" placeholder="Search by product name" />
+            </div>
+            <div class="filter-group">
+              <div class="category-buttons" id="categoryButtons"></div>
+              <select id="sortSelect" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="priceLow">Price: Low to High</option>
+                <option value="priceHigh">Price: High to Low</option>
+                <option value="rating">Highest Rating</option>
+                <option value="newest">Newest</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="productsGrid" class="products-grid"></div>
+        </section>
+
+        <section id="about" class="about-section reveal">
+          <div class="about-card">
+            <p class="eyebrow">Why NovaStore</p>
+            <h3>Crafted for people who value design, quality, and effortless living.</h3>
+            <p>
+              From precision-engineered tech to timeless fashion pieces, every product is selected for its quality,
+              comfort, and visual impact.
+            </p>
+          </div>
+          <div class="about-card accent-card">
+            <ul>
+              <li>Luxury-grade materials</li>
+              <li>Thoughtful everyday essentials</li>
+              <li>Seamless digital experience</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <footer id="contact" class="footer reveal">
+        <div>
+          <a href="#home" class="logo footer-logo">
+            <img src="images/logo.svg" alt="NovaStore logo" />
+            <span>NovaStore</span>
+          </a>
+          <p>Premium products and elevated shopping experiences for the modern consumer.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+        </div>
+        <div>
+          <h4>Stay in the Loop</h4>
+          <form class="newsletter">
+            <input type="email" placeholder="Email address" />
+            <button class="btn btn-primary btn-ripple" type="submit">Join</button>
+          </form>
+        </div>
+      </footer>
+    </div>
+
+    <aside class="cart-sidebar" id="cartSidebar" aria-label="Shopping cart">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Your cart</p>
+          <h3>Selected pieces</h3>
+        </div>
+        <button class="icon-btn btn-ripple" id="closeCart" aria-label="Close cart">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-summary">
+        <div class="summary-row"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+        <div class="summary-row"><span>Tax</span><strong id="tax">$0.00</strong></div>
+        <div class="summary-row"><span>Delivery</span><strong id="delivery">$0.00</strong></div>
+        <div class="summary-row total"><span>Grand Total</span><strong id="grandTotal">$0.00</strong></div>
+        <button class="btn btn-primary btn-ripple checkout-btn">Checkout</button>
+      </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="modal" id="productModal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close btn-ripple" id="closeModal" aria-label="Close modal">✕</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js?v=2"></script>
+  </body>
+</html>
