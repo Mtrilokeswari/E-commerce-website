@@ -10,7 +10,7 @@ const products = [
     stock: 35,
     discount: 8,
     description: 'Aerospace-grade titanium design, A18 Pro performance, and a pro-grade camera system for next-level photography.',
-    image: 'https://images.unsplash.com/photo-1695048133142-1a2046d2e5f4?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1726587912109-3422e8f54741?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8aXBob25lJTIwMTYlMjBwcm8lMjBtYXh8ZW58MHx8MHx8fDA%3D',
     badge: 'New',
     delivery: '1-2 Days',
     warranty: '1 Year Apple Warranty',
@@ -28,7 +28,7 @@ const products = [
     stock: 28,
     discount: 10,
     description: 'Flagship performance with a brilliant display, elite camera setup, and premium craftsmanship for everyday excellence.',
-    image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80',
+    image: 'https://rukminim2.flixcart.com/image/480/640/xif0q/mobile/f/j/t/-original-imahggetqzszzxqh.jpeg?q=90',
     badge: 'Best Seller',
     delivery: '1-2 Days',
     warranty: '1 Year Samsung Warranty',
@@ -46,7 +46,7 @@ const products = [
     stock: 60,
     discount: 15,
     description: 'Active noise cancellation, immersive audio, and a compact charging case tailored for all-day listening comfort.',
-    image: 'https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&w=900&q=80',
+    image: 'https://media.tatacroma.com/Croma%20Assets/Communication/Headphones%20And%20Earphones/Images/317553_1_oDCnf4RIYr.png?updatedAt=1757512635211',
     badge: 'Trending',
     delivery: '1-2 Days',
     warranty: '1 Year Apple Warranty',
@@ -64,7 +64,7 @@ const products = [
     stock: 40,
     discount: 12,
     description: 'Studio-grade sound, intelligent noise control, and plush comfort for immersive music and calls anywhere.',
-    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80',
+   image: 'https://m.media-amazon.com/images/I/71GtKNJjqkL._AC_UF350,350_QL80_.jpg',
     badge: 'Trending',
     delivery: '1-2 Days',
     warranty: '2 Year Sony Warranty',
@@ -82,7 +82,7 @@ const products = [
     stock: 33,
     discount: 9,
     description: 'Health insights, fitness tracking, and a refined lightweight design that fits naturally into your everyday routine.',
-    image: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80',
+   image: 'https://m.media-amazon.com/images/I/71roT3lDUvL._AC_UF1000,1000_QL80_.jpg',
     badge: 'Hot Deal',
     delivery: '1-2 Days',
     warranty: '1 Year Apple Warranty',
@@ -100,7 +100,7 @@ const products = [
     stock: 18,
     discount: 14,
     description: 'Ultra-portable premium laptop with a brilliant display, robust performance, and sleek minimalist styling.',
-    image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80',
+    image: 'https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22964107/akrales_211015_4758_0067.jpg?quality=90&strip=all&crop=16.666666666667,0,66.666666666667,100',
     badge: 'Limited Edition',
     delivery: '2-3 Days',
     warranty: '1 Year Dell Warranty',
@@ -190,7 +190,7 @@ const products = [
     stock: 110,
     discount: 18,
     description: 'Lightweight skin-perfecting foundation with a natural matte finish and long-wear comfort for everyday glam.',
-    image: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80',
+    image: 'https://www.lakmesalon.in/cdn/shop/files/29689_H-8901030971129.jpg?v=1698992350&width=1946',
     badge: 'Best Seller',
     delivery: '2-3 Days',
     skinType: 'All Skin Types',
@@ -208,8 +208,8 @@ const products = [
     stock: 140,
     discount: 20,
     description: 'Rich color payoff, velvety texture, and long-lasting wear designed to stay fresh from morning to evening.',
-    image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80',
-    badge: 'Hot Deal',
+    image: 'https://static.beautytocare.com/media/catalog/product/m/a/maybelline-superstay-matte-ink-liquid-lipstick-65-seductress-5ml.jpg',
+badge: 'Hot Deal',
     delivery: '2-3 Days',
     skinType: 'All Skin Types',
     colorVariants: ['Berry', 'Rose', 'Nude'],
@@ -226,7 +226,7 @@ const products = [
     stock: 95,
     discount: 15,
     description: 'Gentle daily face wash infused with rice extract to cleanse, comfort, and brighten your skin naturally.',
-    image: 'https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?auto=format&fit=crop&w=900&q=80',
+    image: 'https://rkcosmetic.in/wp-content/uploads/2025/08/product-jpeg-1000x1000-3.webp',
     badge: 'Trending',
     delivery: '2-3 Days',
     skinType: 'Sensitive Skin',
@@ -244,7 +244,7 @@ const products = [
     stock: 120,
     discount: 12,
     description: 'A dermatologist-recommended cleanser that removes impurities delicately while keeping the skin soft and balanced.',
-    image: 'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=80',
+    image: 'http://www.cosmosentials.com/cdn/shop/files/cetaphil-gentle-exfoliating-sa-cleanser-6860668.png?v=1772523816',
     badge: 'Best Seller',
     delivery: '2-3 Days',
     skinType: 'Dry to Sensitive Skin',
@@ -262,7 +262,7 @@ const products = [
     stock: 75,
     discount: 16,
     description: 'Potent vitamin C serum that helps brighten skin tone, improve clarity, and support a healthy glow.',
-    image: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=80',
+    image: 'https://img.thecdn.in/365412/minimalist-2-alpha-arbutin-face-serum-30-ml-with-1757416763722_SKU-12279_0.jpg?width=600&format=webp',
     badge: 'Trending',
     delivery: '2-3 Days',
     skinType: 'Normal to Oily Skin',
@@ -280,7 +280,7 @@ const products = [
     stock: 100,
     discount: 14,
     description: 'Nourishing shampoo formulated to gently cleanse hair while leaving it smooth, shiny, and beautifully manageable.',
-    image: 'https://i5.walmartimages.com/seo/L-Oreal-Paris-Elvive-Hyaluron-Pure-Moisturizing-Shampoo-for-Oily-Hair-13-5-fl-oz_e9a9a77d-75de-41d3-89f0-af21db738215.04e13c72d7e48e8b22b6048cdf4b24a9.jpeg',
+   image: 'https://images-static.nykaa.com/media/catalog/product/a/c/ace06428901526588985_12.jpg?tr=w-500',
     badge: 'New',
     delivery: '2-3 Days',
     skinType: 'All Hair Types',
@@ -298,7 +298,7 @@ const products = [
     stock: 130,
     discount: 13,
     description: 'Moisturizing body lotion with jojoba oil and vitamin E for soft, supple skin after every shower.',
-    image: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80',
+    image: 'https://media6.ppl-media.com/tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/368285/nivea-nourishing-body-milk-l-and-soft-moisturizing-cream_1_display_1698651440_d23bc2cf.jpg',
     badge: 'Best Seller',
     delivery: '2-3 Days',
     skinType: 'Dry Skin',
@@ -316,7 +316,7 @@ const products = [
     stock: 88,
     discount: 17,
     description: 'Broad-spectrum sunscreen that protects against sun damage while keeping the skin comfortable, light, and matte.',
-    image: 'https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80',
+    image: 'https://smytten-image.gumlet.io/discover_product/1732020287_DTDC0137AB11-D1.jpg',
     badge: 'Trending',
     delivery: '2-3 Days',
     skinType: 'Oily to Combination Skin',
@@ -334,7 +334,7 @@ const products = [
     stock: 82,
     discount: 15,
     description: 'Gel-cream moisturizer that hydrates deeply and calms the skin with green tea and niacinamide.',
-    image: 'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=80',
+   image: 'https://m.media-amazon.com/images/I/41wT-0qMdgL.jpg',
     badge: 'New',
     delivery: '2-3 Days',
     skinType: 'Combination Skin',
@@ -352,7 +352,7 @@ const products = [
     stock: 140,
     discount: 11,
     description: 'Creamy body wash with nourishing care that leaves your skin feeling refreshed, smooth, and comforted after every rinse.',
-    image: 'https://source.unsplash.com/featured/900x900?body+wash',
+    image: 'https://www.samyaksupermart.com/cdn/shop/files/41B_XvtqCwL._SL1000.jpg?v=1745407188',
     badge: 'Best Seller',
     delivery: '2-3 Days',
     skinType: 'Dry Skin',
@@ -387,7 +387,7 @@ const products = [
     stock: 50,
     discount: 10,
     description: 'Structured travel backpack with smart compartments, padded comfort, and a sleek premium finish for work and travel.',
-    image: 'https://tse4.mm.bing.net/th/id/OIP.vR9WzDnkwLCIJEwZK3HidwHaHf?r=0&rs=1&pid=ImgDetMain&o=7&rm=3',
+    image: 'https://m.media-amazon.com/images/I/61jatsZsI3L._AC_UY1000_.jpg',
     badge: 'Best Seller',
     delivery: '1-2 Days',
     colorVariants: ['Black', 'Navy'],
@@ -404,7 +404,7 @@ const products = [
     stock: 44,
     discount: 9,
     description: 'Stylish polarized sunglasses designed to elevate your look while reducing glare and enhancing comfort outdoors.',
-    image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80',
+    image: 'http://www.glassesindia.com/cdn/shop/files/rn-image_picker_lib_temp_20073e81-1071-41ae-ab3e-bd7be9f6d8f6.jpg?v=1758191466',
     badge: 'Trending',
     delivery: '1-2 Days',
     colorVariants: ['Black', 'Tortoise'],
@@ -438,7 +438,7 @@ const products = [
     stock: 80,
     discount: 11,
     description: 'Compact wireless power bank offering fast charging, durable build quality, and dependable backup power on the move.',
-    image: 'https://m.media-amazon.com/images/I/61JSd8n0M3L._AC_.jpg',
+    image: 'https://www.ugreenindia.com/cdn/shop/files/51xFD7kdOWL._AC_SL1500.jpg?v=1763832622&width=1214',
     badge: 'Hot Deal',
     delivery: '1-2 Days',
     colorVariants: ['Black', 'White'],
@@ -455,7 +455,7 @@ const products = [
     stock: 72,
     discount: 15,
     description: 'Soft premium hoodie with a relaxed fit, cozy texture, and everyday style crafted for all-day comfort.',
-    image: 'https://i5.walmartimages.com/seo/WAENQINLA-Big-and-Tall-Graphic-Hoodies-for-Men-Novelty-3D-Print-Pullover-with-Kangaroo-Pocket-Fashion-Hooded-Sweatshirt_49ce5f6c-e79f-4ef8-8250-a194b71ff687.6c065d673ed257246bfe9230fde1e868.jpeg',
+    image: 'https://image.cdn.shpy.in/352617/puma-hoodies-1707826754719_SKU-4825_0.jpg?format=webp',
     badge: 'Trending',
     delivery: '1-2 Days',
     colorVariants: ['Black', 'Grey', 'Navy'],
@@ -472,7 +472,7 @@ const products = [
     stock: 64,
     discount: 12,
     description: 'Breathable cushioned sneakers with a clean silhouette that blends comfort, versatility, and modern streetwear style.',
-    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80',
+    image: 'https://assets.ajio.com/medias/sys_master/root/20240220/JIUb/65d4cac205ac7d77bb6a5cd2/-1117Wx1400H-469581310-black-MODEL.jpg',
     badge: 'Best Seller',
     delivery: '1-2 Days',
     colorVariants: ['White', 'Rose', 'Black'],
@@ -489,7 +489,7 @@ const products = [
     stock: 58,
     discount: 10,
     description: 'Classic denim jacket with a tailored fit, durable finish, and iconic styling for everyday layering.',
-    image: 'https://oldnavy.gap.com/webcontent/0052/755/033/cn52755033.jpg',
+    image: 'https://i.ebayimg.com/images/g/2TYAAOSwW8lkCl-y/s-l1200.jpg',
     badge: 'New',
     delivery: '1-2 Days',
     colorVariants: ['Blue', 'Black'],
@@ -547,6 +547,7 @@ const sortSelect = document.getElementById('sortSelect');
 const cartCount = document.getElementById('cartCount');
 const wishlistCount = document.getElementById('wishlistCount');
 const cartSidebar = document.getElementById('cartSidebar');
+const wishlistSidebar = document.getElementById('wishlistSidebar');
 const overlay = document.getElementById('overlay');
 const productModal = document.getElementById('productModal');
 const modalBody = document.getElementById('modalBody');
@@ -555,9 +556,12 @@ const themeToggle = document.getElementById('themeToggle');
 const mobileToggle = document.getElementById('mobileToggle');
 const navLinks = document.getElementById('navLinks');
 const cartToggle = document.getElementById('cartToggle');
+const wishlistToggle = document.getElementById('wishlistToggle');
 const closeCart = document.getElementById('closeCart');
+const closeWishlist = document.getElementById('closeWishlist');
 const closeModal = document.getElementById('closeModal');
 const cartItems = document.getElementById('cartItems');
+const wishlistItems = document.getElementById('wishlistItems');
 const subtotalEl = document.getElementById('subtotal');
 const taxEl = document.getElementById('tax');
 const deliveryEl = document.getElementById('delivery');
@@ -568,6 +572,7 @@ function init() {
   renderCategories();
   renderProducts();
   renderCart();
+  renderWishlist();
   updateCounters();
   bindEvents();
   initReveal();
@@ -579,11 +584,20 @@ function loadState() {
   const storedWishlist = localStorage.getItem('novastore-wishlist');
   const storedTheme = localStorage.getItem('novastore-theme');
 
+  // Load saved cart and wishlist data from localStorage to keep the user's session persistent.
   if (storedCart) {
-    state.cart = JSON.parse(storedCart);
+    try {
+      state.cart = JSON.parse(storedCart);
+    } catch (error) {
+      state.cart = [];
+    }
   }
   if (storedWishlist) {
-    state.wishlist = JSON.parse(storedWishlist);
+    try {
+      state.wishlist = JSON.parse(storedWishlist);
+    } catch (error) {
+      state.wishlist = [];
+    }
   }
   if (storedTheme) {
     state.darkMode = storedTheme === 'dark';
@@ -591,6 +605,7 @@ function loadState() {
 }
 
 function saveState() {
+  // Save both cart and wishlist state so the user always sees the same items after refresh.
   localStorage.setItem('novastore-cart', JSON.stringify(state.cart));
   localStorage.setItem('novastore-wishlist', JSON.stringify(state.wishlist));
   localStorage.setItem('novastore-theme', state.darkMode ? 'dark' : 'light');
@@ -625,7 +640,7 @@ function renderProducts() {
             <img src="${product.image}" alt="${product.name}" loading="lazy" />
             <span class="discount-pill">-${product.discount}%</span>
             <span class="badge-pill">${product.badge}</span>
-            <button class="heart-btn btn-ripple ${isWishlisted ? 'active' : ''}" data-action="toggle-wishlist" data-id="${product.id}" aria-label="Toggle wishlist">♡</button>
+            <button class="heart-btn btn-ripple ${isWishlisted ? 'active' : ''}" data-action="toggle-wishlist" data-id="${product.id}" aria-label="Toggle wishlist">${isWishlisted ? '♥' : '♡'}</button>
           </div>
           <div class="product-body">
             <div class="product-top">
@@ -733,12 +748,21 @@ function bindEvents() {
     openCart();
   });
 
+  wishlistToggle.addEventListener('click', () => {
+    openWishlist();
+  });
+
   closeCart.addEventListener('click', () => {
     closeCartSidebar();
   });
 
+  closeWishlist.addEventListener('click', () => {
+    closeWishlistSidebar();
+  });
+
   overlay.addEventListener('click', () => {
     closeCartSidebar();
+    closeWishlistSidebar();
     closeModalWindow();
   });
 
@@ -755,6 +779,18 @@ function bindEvents() {
       updateCartQuantity(productId, -1);
     } else if (button.dataset.action === 'remove') {
       removeFromCart(productId);
+    }
+  });
+
+  wishlistItems.addEventListener('click', (event) => {
+    const button = event.target.closest('button');
+    if (!button) return;
+
+    const productId = Number(button.dataset.id);
+    if (button.dataset.action === 'move-to-cart') {
+      moveWishlistItemToCart(productId);
+    } else if (button.dataset.action === 'remove-wishlist') {
+      removeFromWishlist(productId);
     }
   });
 
@@ -789,6 +825,8 @@ function addToCart(productId) {
   const product = products.find((item) => item.id === productId);
   if (!product) return;
 
+  // The first click should push a single item with quantity 1.
+  // Every later click on the same product should only increment its quantity.
   const existingItem = state.cart.find((item) => item.id === productId);
   if (existingItem) {
     existingItem.quantity += 1;
@@ -798,6 +836,7 @@ function addToCart(productId) {
 
   saveState();
   renderCart();
+  renderWishlist();
   updateCounters();
   showToast(`${product.name} added to cart`, 'success');
 }
@@ -823,6 +862,15 @@ function removeFromCart(productId) {
   updateCounters();
 }
 
+function formatCurrency(value) {
+  // Keep every cart amount in Indian Rupees so the store uses one currency consistently.
+  return new Intl.NumberFormat('en-IN', {
+    style: 'currency',
+    currency: 'INR',
+    maximumFractionDigits: 2,
+  }).format(value);
+}
+
 function renderCart() {
   if (!state.cart.length) {
     cartItems.innerHTML = `
@@ -842,14 +890,14 @@ function renderCart() {
         <img src="${item.image}" alt="${item.name}" />
         <div style="flex:1;">
           <h4>${item.name}</h4>
-          <p>$${item.price} each</p>
+          <p>${formatCurrency(item.price)} each</p>
           <div class="quantity-controls">
             <button class="qty-btn btn-ripple" data-action="decrease" data-id="${item.id}">-</button>
             <span>${item.quantity}</span>
             <button class="qty-btn btn-ripple" data-action="increase" data-id="${item.id}">+</button>
           </div>
           <div class="product-actions" style="margin-top:10px;">
-            <strong>$${item.price * item.quantity}</strong>
+            <strong>${formatCurrency(item.price * item.quantity)}</strong>
             <button class="text-link" data-action="remove" data-id="${item.id}">Remove</button>
           </div>
         </div>
@@ -866,36 +914,122 @@ function updateSummary() {
   const delivery = subtotal > 0 ? 24 : 0;
   const grandTotal = subtotal + tax + delivery;
 
-  subtotalEl.textContent = `$${subtotal.toFixed(2)}`;
-  taxEl.textContent = `$${tax.toFixed(2)}`;
-  deliveryEl.textContent = `$${delivery.toFixed(2)}`;
-  grandTotalEl.textContent = `$${grandTotal.toFixed(2)}`;
+  subtotalEl.textContent = formatCurrency(subtotal);
+  taxEl.textContent = formatCurrency(tax);
+  deliveryEl.textContent = formatCurrency(delivery);
+  grandTotalEl.textContent = formatCurrency(grandTotal);
 }
 
 function updateCounters() {
-  cartCount.textContent = state.cart.reduce((sum, item) => sum + item.quantity, 0);
-  wishlistCount.textContent = state.wishlist.length;
+  const cartTotal = state.cart.reduce((sum, item) => sum + item.quantity, 0);
+  const wishlistTotal = state.wishlist.length;
+
+  syncBadge(cartCount, cartTotal);
+  syncBadge(wishlistCount, wishlistTotal);
+}
+
+function syncBadge(badgeElement, count) {
+  const normalizedCount = count > 99 ? 99 : count;
+  const displayCount = count > 99 ? '99+' : String(normalizedCount);
+
+  badgeElement.textContent = displayCount;
+  badgeElement.classList.remove('hidden');
+  badgeElement.classList.remove('bump');
+  badgeElement.classList.remove('is-single', 'is-multi', 'is-limit');
+
+  if (count >= 100) {
+    badgeElement.classList.add('is-limit');
+  } else if (count >= 10) {
+    badgeElement.classList.add('is-multi');
+  } else {
+    badgeElement.classList.add('is-single');
+  }
+
+  void badgeElement.offsetWidth;
+  badgeElement.classList.add('bump');
+}
+
+function renderWishlist() {
+  if (!state.wishlist.length) {
+    wishlistItems.innerHTML = `
+      <div class="empty-state">
+        <h3>Your wishlist is empty</h3>
+        <p>Save a few premium pieces and they will appear here.</p>
+      </div>
+    `;
+    return;
+  }
+
+  wishlistItems.innerHTML = state.wishlist
+    .map((productId) => {
+      const product = products.find((item) => item.id === productId);
+      if (!product) return '';
+
+      return `
+        <div class="cart-item">
+          <img src="${product.image}" alt="${product.name}" />
+          <div style="flex:1;">
+            <h4>${product.name}</h4>
+            <p>₹${product.price.toLocaleString('en-IN')}</p>
+            <div class="product-actions" style="margin-top:10px;">
+              <button class="btn btn-primary btn-ripple" data-action="move-to-cart" data-id="${product.id}">Move to Cart</button>
+              <button class="text-link" data-action="remove-wishlist" data-id="${product.id}">Remove</button>
+            </div>
+          </div>
+        </div>
+      `;
+    })
+    .join('');
 }
 
 function toggleWishlist(productId) {
-  if (state.wishlist.includes(productId)) {
+  const isAlreadySaved = state.wishlist.includes(productId);
+
+  if (isAlreadySaved) {
     state.wishlist = state.wishlist.filter((id) => id !== productId);
+    showToast('Removed from wishlist', 'success');
   } else {
     state.wishlist.push(productId);
+    showToast('Added to wishlist', 'success');
   }
 
   saveState();
   updateCounters();
   renderProducts();
-  showToast('Wishlist updated', 'success');
+  renderWishlist();
+}
+
+function removeFromWishlist(productId) {
+  state.wishlist = state.wishlist.filter((id) => id !== productId);
+  saveState();
+  updateCounters();
+  renderProducts();
+  renderWishlist();
+  showToast('Removed from wishlist', 'success');
+}
+
+function moveWishlistItemToCart(productId) {
+  addToCart(productId);
+  removeFromWishlist(productId);
+  openCart();
 }
 
 function openCart() {
+  document.body.classList.remove('wishlist-open');
   document.body.classList.add('cart-open');
 }
 
 function closeCartSidebar() {
   document.body.classList.remove('cart-open');
+}
+
+function openWishlist() {
+  document.body.classList.remove('cart-open');
+  document.body.classList.add('wishlist-open');
+}
+
+function closeWishlistSidebar() {
+  document.body.classList.remove('wishlist-open');
 }
 
 function openModal(productId) {
@@ -1001,7 +1135,7 @@ window.addEventListener('click', (event) => {
 });
 
 window.addEventListener('click', (event) => {
-  const modalAction = event.target.closest('[data-action]');
+  const modalAction = event.target.closest('#productModal [data-action]');
   if (!modalAction) return;
 
   const productId = Number(modalAction.dataset.id);

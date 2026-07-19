@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=2" />
+    <link rel="stylesheet" href="style.css?v=3" />
   </head>
   <body>
     <div class="page-shell">
@@ -37,11 +37,11 @@
           </button>
           <button class="icon-btn wishlist-btn btn-ripple" id="wishlistToggle" aria-label="Open wishlist">
             <span>♡</span>
-            <span class="badge wishlist-count" id="wishlistCount">0</span>
+            <span class="badge wishlist-count hidden" id="wishlistCount">0</span>
           </button>
           <button class="icon-btn cart-btn btn-ripple" id="cartToggle" aria-label="Open cart">
             <span>🛍️</span>
-            <span class="badge cart-count" id="cartCount">0</span>
+            <span class="badge cart-count hidden" id="cartCount">0</span>
           </button>
         </div>
       </header>
@@ -180,6 +180,17 @@
       </div>
     </aside>
 
+    <aside class="cart-sidebar wishlist-sidebar" id="wishlistSidebar" aria-label="Wishlist">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Your wishlist</p>
+          <h3>Saved pieces</h3>
+        </div>
+        <button class="icon-btn btn-ripple" id="closeWishlist" aria-label="Close wishlist">✕</button>
+      </div>
+      <div id="wishlistItems" class="cart-items wishlist-items"></div>
+    </aside>
+
     <div class="overlay" id="overlay"></div>
 
     <div class="modal" id="productModal" aria-hidden="true">
@@ -191,6 +202,6 @@
 
     <div class="toast-container" id="toastContainer"></div>
 
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
   </body>
 </html>
